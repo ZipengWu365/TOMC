@@ -2,10 +2,10 @@
   "schema": "tomc-cumulative-clones-v1",
   "repository": "ZipengWu365/TOMC",
   "source": "archived_github_traffic_api_daily_counts",
-  "observed_at": "2026-12-05T15:48:46+00:00",
+  "observed_at": "2026-12-06T15:50:28+00:00",
   "first_recorded_date": "2026-10-02",
-  "last_recorded_date": "2026-12-04",
-  "count": 4845,
+  "last_recorded_date": "2026-12-05",
+  "count": 4927,
   "daily": [
     {
       "date": "2026-10-02",
@@ -262,6 +262,10 @@
     {
       "date": "2026-12-04",
       "count": 85
+    },
+    {
+      "date": "2026-12-05",
+      "count": 82
     }
   ],
   "scope": "Sum of recorded UTC dates, each counted once; unavailable history is excluded."
