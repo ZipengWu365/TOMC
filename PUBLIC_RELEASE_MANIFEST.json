@@ -117,12 +117,12 @@
     {
       "path": "README.md",
       "bytes": 9431,
-      "sha256": "6df409902d6a585f1de973e43c6f75849dfa5cbe116b29a1b44064a5143ec325"
+      "sha256": "37c58078cd75c18a68b7fcf967cb3497c18b69284ce60eb5835d3304ccab5de0"
     },
     {
       "path": "README_zh.md",
       "bytes": 9483,
-      "sha256": "a269fe54ff82369fce614ea51b9630897b4bc21e993e056a7bd9bb47af0751d9"
+      "sha256": "39d824a18c297ab4465ca2e0f1f7c39fb6930d964ae25468307e7e920f3249f1"
     },
     {
       "path": "REPLICATIONS.md",
@@ -487,7 +487,7 @@
     {
       "path": "assets/traffic/updated.svg",
       "bytes": 473,
-      "sha256": "39d8c45f7da297760fe2a6549c86ab345231fa7383d9c323b766186caac47298"
+      "sha256": "e7baa8803a5479078f1f1497e49d6a2817b39b8ecbf016a28b217a4987740c0f"
     },
     {
       "path": "benchmarks/HISTORICAL_BEAM.md",
@@ -1627,12 +1627,12 @@
     {
       "path": "metrics/traffic/cumulative.json",
       "bytes": 4403,
-      "sha256": "2d771dc1b7927eaf2df3f0303fd329f599897eb0c2bb4534766685e0b6b5e3b8"
+      "sha256": "59ea6c284187366af97ff05eb24c72bfa039c88a0ff087af917fa52db6c3ac23"
     },
     {
       "path": "metrics/traffic/latest.json",
       "bytes": 1575,
-      "sha256": "810ab72d4897950555221ab6bb2f1f3e6c6725e9d55d3e2f0ae33574b0429415"
+      "sha256": "d397d2dc07ee37fd7a21a8848b1fadd62dc2fc1065e72c64e7b656864ac5ca38"
     },
     {
       "path": "metrics/traffic/snapshots/2026-10-16-github_traffic_api.json",
@@ -1910,9 +1910,14 @@
       "sha256": "810ab72d4897950555221ab6bb2f1f3e6c6725e9d55d3e2f0ae33574b0429415"
     },
     {
+      "path": "metrics/traffic/snapshots/2026-12-10-github_traffic_api.json",
+      "bytes": 1575,
+      "sha256": "d397d2dc07ee37fd7a21a8848b1fadd62dc2fc1065e72c64e7b656864ac5ca38"
+    },
+    {
       "path": "metrics/traffic/stars.json",
       "bytes": 138,
-      "sha256": "bbe3a17663267eeff43e7522c3a1b48be684b7aabe9d0b77738b4777fd787e10"
+      "sha256": "e2f05a4a3aa9ca8ea2f40f16803f6c67b6b6fbf732d520cdcd215ec0463ec3f2"
     },
     {
       "path": "mkdocs.yml",
@@ -3710,7 +3715,7 @@
       "sha256": "be8dbb0aa75e27d1625255b99019c1b078833d1afc864951da7d6de1c4b70807"
     }
   ],
-  "total_bytes": 148628445,
+  "total_bytes": 148630020,
   "self_excluded": [
     "PUBLIC_RELEASE_MANIFEST.json",
     "SHA256SUMS"
