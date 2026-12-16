@@ -467,7 +467,7 @@
     {
       "path": "assets/traffic/clones-total.svg",
       "bytes": 452,
-      "sha256": "00b6a29007a07afde9ba315ed81b9b283adfcfcbd5e966ca88339a94bb95a5f1"
+      "sha256": "91fba0283c7e88103fd03ef225087baf08c88c4f73ada478a7a494127a3397ab"
     },
     {
       "path": "assets/traffic/clones.svg",
@@ -482,7 +482,7 @@
     {
       "path": "assets/traffic/unique-cloners.svg",
       "bytes": 464,
-      "sha256": "7d7f728fcd4b3821f6d8ac43a8aa1231cc44ef4264013ebfbfdefb66ae5782dc"
+      "sha256": "ad816dbfec30571f0c6a804b51373d5b29991b600639828b48ff6591975e5e30"
     },
     {
       "path": "assets/traffic/updated.svg",
@@ -1626,13 +1626,13 @@
     },
     {
       "path": "metrics/traffic/cumulative.json",
-      "bytes": 4699,
-      "sha256": "dbb013f249dc21bf44ad22e1b8a920b6d35cfe840d492385bceb2a1b01c32865"
+      "bytes": 4817,
+      "sha256": "d3449d321827ff466683a708912dc25c51d608c82621026eaffa73243620d992"
     },
     {
       "path": "metrics/traffic/latest.json",
       "bytes": 1576,
-      "sha256": "85f3ffd3c6425da22fc77ffa517ad9a0af9356b2b35948da30f0b926b8cfee43"
+      "sha256": "f4130a2bfbe8c55ff1c1045b161cb3288b1464b4873c5f0a509319b9ef400e84"
     },
     {
       "path": "metrics/traffic/snapshots/2026-10-16-github_traffic_api.json",
@@ -1937,12 +1937,12 @@
     {
       "path": "metrics/traffic/snapshots/2026-12-16-github_traffic_api.json",
       "bytes": 1576,
-      "sha256": "85f3ffd3c6425da22fc77ffa517ad9a0af9356b2b35948da30f0b926b8cfee43"
+      "sha256": "f4130a2bfbe8c55ff1c1045b161cb3288b1464b4873c5f0a509319b9ef400e84"
     },
     {
       "path": "metrics/traffic/stars.json",
       "bytes": 138,
-      "sha256": "ad3b1d2ca28262b7e2f120a9d6f13eeb76848d2d8f7b2a670c25cf7cc8f0ec6c"
+      "sha256": "eb448177b9ad56825e8f3ff4140af293a31c4f5a3741ddbba4d733ab2f938432"
     },
     {
       "path": "mkdocs.yml",
@@ -3740,7 +3740,7 @@
       "sha256": "be8dbb0aa75e27d1625255b99019c1b078833d1afc864951da7d6de1c4b70807"
     }
   ],
-  "total_bytes": 148638196,
+  "total_bytes": 148638314,
   "self_excluded": [
     "PUBLIC_RELEASE_MANIFEST.json",
     "SHA256SUMS"
