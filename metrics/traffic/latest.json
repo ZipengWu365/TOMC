@@ -2,7 +2,7 @@
   "schema": "tomc-clone-snapshot-v1",
   "repository": "ZipengWu365/TOMC",
   "source": "github_traffic_api",
-  "observed_at": "2026-12-23T14:06:09+00:00",
+  "observed_at": "2026-12-24T14:08:37+00:00",
   "window": "last_14_days_at_fetch",
   "count": 991,
   "uniques": 400,
