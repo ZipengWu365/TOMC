@@ -2,16 +2,11 @@
   "schema": "tomc-clone-snapshot-v1",
   "repository": "ZipengWu365/TOMC",
   "source": "github_traffic_api",
-  "observed_at": "2026-12-29T15:15:34+00:00",
+  "observed_at": "2026-12-30T14:34:10+00:00",
   "window": "last_14_days_at_fetch",
-  "count": 1042,
-  "uniques": 456,
+  "count": 1072,
+  "uniques": 453,
   "daily": [
-    {
-      "timestamp": "2026-12-15T00:00:00Z",
-      "count": 69,
-      "uniques": 48
-    },
     {
       "timestamp": "2026-12-16T00:00:00Z",
       "count": 54,
@@ -76,6 +71,11 @@
       "timestamp": "2026-12-28T00:00:00Z",
       "count": 85,
       "uniques": 48
+    },
+    {
+      "timestamp": "2026-12-29T00:00:00Z",
+      "count": 99,
+      "uniques": 52
     }
   ]
 }
