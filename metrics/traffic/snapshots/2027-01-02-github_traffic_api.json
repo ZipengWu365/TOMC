@@ -1,0 +1,81 @@
+{
+  "schema": "tomc-clone-snapshot-v1",
+  "repository": "ZipengWu365/TOMC",
+  "source": "github_traffic_api",
+  "observed_at": "2027-01-02T13:55:42+00:00",
+  "window": "last_14_days_at_fetch",
+  "count": 1186,
+  "uniques": 513,
+  "daily": [
+    {
+      "timestamp": "2026-12-19T00:00:00Z",
+      "count": 56,
+      "uniques": 27
+    },
+    {
+      "timestamp": "2026-12-20T00:00:00Z",
+      "count": 71,
+      "uniques": 34
+    },
+    {
+      "timestamp": "2026-12-21T00:00:00Z",
+      "count": 72,
+      "uniques": 51
+    },
+    {
+      "timestamp": "2026-12-22T00:00:00Z",
+      "count": 71,
+      "uniques": 37
+    },
+    {
+      "timestamp": "2026-12-23T00:00:00Z",
+      "count": 53,
+      "uniques": 28
+    },
+    {
+      "timestamp": "2026-12-24T00:00:00Z",
+      "count": 56,
+      "uniques": 40
+    },
+    {
+      "timestamp": "2026-12-25T00:00:00Z",
+      "count": 73,
+      "uniques": 45
+    },
+    {
+      "timestamp": "2026-12-26T00:00:00Z",
+      "count": 59,
+      "uniques": 37
+    },
+    {
+      "timestamp": "2026-12-27T00:00:00Z",
+      "count": 151,
+      "uniques": 61
+    },
+    {
+      "timestamp": "2026-12-28T00:00:00Z",
+      "count": 85,
+      "uniques": 48
+    },
+    {
+      "timestamp": "2026-12-29T00:00:00Z",
+      "count": 99,
+      "uniques": 52
+    },
+    {
+      "timestamp": "2026-12-30T00:00:00Z",
+      "count": 130,
+      "uniques": 71
+    },
+    {
+      "timestamp": "2026-12-31T00:00:00Z",
+      "count": 113,
+      "uniques": 60
+    },
+    {
+      "timestamp": "2027-01-01T00:00:00Z",
+      "count": 97,
+      "uniques": 51
+    }
+  ]
+}

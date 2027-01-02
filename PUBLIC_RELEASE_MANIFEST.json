@@ -117,12 +117,12 @@
     {
       "path": "README.md",
       "bytes": 9431,
-      "sha256": "8a45111dd9b8302de8401c46a1bea45962eb9676b0ccbb00c1a354e0c196aa01"
+      "sha256": "ebb21b50a3841e10c3a2ef51c4dc53cd2aba868622a5f8aa7593a0c33e781baf"
     },
     {
       "path": "README_zh.md",
       "bytes": 9483,
-      "sha256": "c47c697550d2f0624741f40c1654c522109c3afeec13de0551f56a2fff450339"
+      "sha256": "76f8aee29d2f62583f7b61f3ef7c4fa91b2424517005206cf28058881c894b59"
     },
     {
       "path": "REPLICATIONS.md",
@@ -467,7 +467,7 @@
     {
       "path": "assets/traffic/clones-total.svg",
       "bytes": 452,
-      "sha256": "fc1faf0b28c758865149ce2d2520431f6cab58615b8149ab8ae9582cf1d2c44e"
+      "sha256": "ac7256993ddc07eaa797354b4dc90da40c5104edd90673a66a4e52018bfca3ff"
     },
     {
       "path": "assets/traffic/clones.svg",
@@ -482,12 +482,12 @@
     {
       "path": "assets/traffic/unique-cloners.svg",
       "bytes": 464,
-      "sha256": "26746a450afe2f5b6a4c179d4ba2970aff2acbe1a207130f40a0f09ba3bbdaa9"
+      "sha256": "77af70f92a1309a5d1b8fc76230b04433fc45cf207c5ddaa80fd34baf5d82645"
     },
     {
       "path": "assets/traffic/updated.svg",
       "bytes": 473,
-      "sha256": "29191faab13488bb4c73f986752b8c8bb425fc734dee4ef604818d48669ddb08"
+      "sha256": "c64235ed19e8000b3c9b5853c9b4561917b6e961d64fe4dd934b0d558fd23242"
     },
     {
       "path": "benchmarks/HISTORICAL_BEAM.md",
@@ -1626,13 +1626,13 @@
     },
     {
       "path": "metrics/traffic/cumulative.json",
-      "bytes": 5764,
-      "sha256": "43673414e9c18814f24f3becdad81404db491b216d4484618c50adf9d51adb61"
+      "bytes": 5823,
+      "sha256": "e3cc877cef4bda34496e1aabff774c41df1478e8c8c2c6b9fd7aa8909e2c6196"
     },
     {
       "path": "metrics/traffic/latest.json",
       "bytes": 1579,
-      "sha256": "ad3a7f16a31d0ac467fbb902de5cacafddc2ed27a980e18aa81694d25f08f742"
+      "sha256": "d4780037c33b172306d0e09e70b9695abc2c2150b54ada1ad9be83c24581ed5b"
     },
     {
       "path": "metrics/traffic/snapshots/2026-10-16-github_traffic_api.json",
@@ -2020,9 +2020,14 @@
       "sha256": "ad3a7f16a31d0ac467fbb902de5cacafddc2ed27a980e18aa81694d25f08f742"
     },
     {
+      "path": "metrics/traffic/snapshots/2027-01-02-github_traffic_api.json",
+      "bytes": 1579,
+      "sha256": "d4780037c33b172306d0e09e70b9695abc2c2150b54ada1ad9be83c24581ed5b"
+    },
+    {
       "path": "metrics/traffic/stars.json",
       "bytes": 138,
-      "sha256": "77aca12b521dcf6c5cd96c3b73f417aecfda02f32b747c41a82739779557c686"
+      "sha256": "89029d8a402b3c6f79f2cd8dc8d78998f52020cd900bbaed973c6628c335edb3"
     },
     {
       "path": "mkdocs.yml",
@@ -3820,7 +3825,7 @@
       "sha256": "be8dbb0aa75e27d1625255b99019c1b078833d1afc864951da7d6de1c4b70807"
     }
   ],
-  "total_bytes": 148664486,
+  "total_bytes": 148666124,
   "self_excluded": [
     "PUBLIC_RELEASE_MANIFEST.json",
     "SHA256SUMS"
